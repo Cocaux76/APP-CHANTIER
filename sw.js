@@ -1,5 +1,5 @@
-/* Suivi chantier Rue des Capucins — version 501e29f9fce7 */
-const CACHE = "capucins-501e29f9fce7";
+/* Suivi chantier Rue des Capucins — version 6e483ae8a6fb */
+const CACHE = "capucins-6e483ae8a6fb";
 const FICHIERS = ["./","./index.html","./manifest.webmanifest","./icone-180.png","./icone-192.png","./icone-512.png"];
 
 self.addEventListener("install", (e) => {
